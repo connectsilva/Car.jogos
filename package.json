@@ -1,0 +1,9 @@
+{
+  "name":"street-racing-brasil-open-world",
+  "version":"1.0.0",
+  "private":true,
+  "type":"module",
+  "scripts":{"dev":"vite --host 0.0.0.0","build":"tsc && vite build","preview":"vite preview --host 0.0.0.0"},
+  "dependencies":{"@dimforge/rapier3d-compat":"^0.17.3","three":"^0.171.0"},
+  "devDependencies":{"typescript":"^5.7.2","vite":"^6.0.5"}
+}
